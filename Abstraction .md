@@ -29,6 +29,7 @@ To create an **abstract class** named `Shape` with an **abstract method** `calcu
 ---
 
 ## 💻 Program
+```
 from abc import ABC, abstractmethod
 
 class Shape(ABC):
@@ -56,6 +57,7 @@ c = Circle()
 
 print("Area of Rectangle:", r.calculate_area())
 print("Area of Circle:", c.calculate_area())
+```
 ## Output
 Area of Rectangle: 50
 Area of Circle: 153.86
